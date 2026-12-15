@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Playground.Domain\Playground.Domain.csproj" />
+  </ItemGroup>
+</Project>
