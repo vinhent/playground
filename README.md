@@ -1,3 +1,3 @@
 # Vincent's Playground
 
-Where half-baked ideas, weekend experiments, and "what happens if I do this?" snippets live. Expect messy code and frequent changes.
+Where half-baked ideas and weekend experiments live—and where I capture what I learn, keep track of what I want to remember how to build, and share what I know with others. Expect messy code and frequent changes.
